@@ -1,0 +1,28 @@
+{
+ "id": "w024",
+ "title": "真草千字文",
+ "yomi": "しんそうせんじもん",
+ "aliases": [
+  "智永千字文",
+  "関中本千字文"
+ ],
+ "writer": "智永",
+ "writerYomi": "ちえい",
+ "script": "楷書・草書",
+ "era": "隋",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "智永真草千字文",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000004_%E5%A2%A8%E6%8B%93%E6%99%BA%E6%B0%B8%E6%9B%B8%E7%9C%9F%E8%8D%89%E5%8D%83%E6%96%87_%E5%86%8A.pdf",
+   "images": "27 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
